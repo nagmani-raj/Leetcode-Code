@@ -1,0 +1,13 @@
+public class Solution {
+    public long maxArrayValue(int[] nums) {
+        long ans = nums[nums.length - 1];
+        for (int i = nums.length - 1; i > 0; --i) {
+            if (ans >= nums[i - 1]) {
+                ans += nums[i - 1];
+            } else {
+                ans = nums[i - 1];
+            }
+        }
+        return ans;
+    }
+}
